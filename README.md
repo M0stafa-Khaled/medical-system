@@ -12,7 +12,7 @@
 
 <img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,redux,pnpm" alt="Tech stack icons" />
 
-[**Live demo**](https://demo.3yadty.com) · [Features](#-features) · [Tech stack](#-tech-stack) · [Getting started](#-getting-started)
+[Features](#-features) · [Tech stack](#-tech-stack) · [Getting started](#-getting-started)
 
 </div>
 
